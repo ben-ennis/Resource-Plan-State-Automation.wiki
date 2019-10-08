@@ -2,7 +2,7 @@ This functionality was created in the Flow Designer on the NY release. Its purpo
 
 There are 3 components developed in this update set:
 
-* A reference field was created on the resource plan called project ('u_project'). The reason this is needed is because out of the box the field linking a resource plan to a project is not always defined in the task field. we address this linkage in with a workflow to populated this field.
+* A reference field was created on the resource plan called project ('u_project'). The reason this is needed is because out of the box the field linking a resource plan to a project is not always defined in the task field. We address this linkage within a workflow to populated this field.
 
 * Populate Project on RP - This flow populates the field above.
 
