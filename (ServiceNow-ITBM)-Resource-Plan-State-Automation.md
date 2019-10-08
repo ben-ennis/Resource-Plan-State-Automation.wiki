@@ -6,6 +6,6 @@ There are 3 components developed in this update set:
 
 * Populate Project on RP - This flow populates the field above.
 
-* Close Resource Plans on PRJ - This flow completes the physical action of closing resource plans. See uploaded screenshot of the flow.
+* Close Resource Plans on PRJ - This flow completes the physical action of closing resource plans.
 
 
